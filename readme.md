@@ -1,4 +1,4 @@
-# 🐦 Twitter Emotion Classification: Komunitas Marah-Marah (BiLSTM Edition)
+# 🐦 Twitter Problem Classification: Komunitas Marah-Marah (BiLSTM Edition)
 
 This repository contains the advanced development of my research on classifying emotional venting on Twitter. This version upgrades the previous methodology by implementing the **BiLSTM** algorithm for better contextual understanding.
 
